@@ -1,16 +1,16 @@
-## Hi there 👋
+# OMTC² | Open-Matrix-Tensor-Compute-Coin
 
-<!--
-**omtccoin/omtccoin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**The proof-of-work coin for NVIDIA Tensor Core GPUs.**
 
-Here are some ideas to get you started:
+Launch planned for Q1 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **No presale and no premine.** Nobody holds coins before the launch.
+- **Two signatures on every payment:** Ed25519 and ML-DSA-87 (NIST standard FIPS 204), built to resist quantum computers.
+- **Encrypted connections between nodes:** BIP 324 with ML-KEM-1024 (NIST standard FIPS 203).
+- **Mined on NVIDIA GPUs from 2018 on:** H100, H200 and B200 in data centers, RTX 20 and newer at home.
+
+The source code will be published here with the first release, under the BSD licence.
+
+[Website](https://omtccoin.com) · [Discord](https://discord.gg/nSAmrjwQUz) · [X](https://x.com/OMTCcoin)
+
+OMTC² is new software. Nobody outside the project has reviewed the mining algorithm yet. Use it at your own risk.
